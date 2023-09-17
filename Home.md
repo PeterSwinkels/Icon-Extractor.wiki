@@ -1,1 +1,1 @@
-This program only displays the extracted icons. If you want to save the icons the required code needs to be added manually.
+This program only displays the extracted icons. If the icons need to saved, the required code needs to be added manually.
